@@ -1,0 +1,19 @@
+.{
+    .name = .ez_compiler,
+    .version = "0.0.1",
+    .dependencies = .{
+        .es_parser = .{
+            .path = "../es-parser",
+        },
+        .ez_checker = .{
+            .path = "../ez-checker",
+        },
+    },
+    .minimum_zig_version = "0.17.0-dev.607+456b2ec07",
+    .fingerprint = 0xc9c47240d45e65cc,
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
